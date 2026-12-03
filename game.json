@@ -1,0 +1,13 @@
+{
+  "name": "stunt-cannon",
+  "title": "Stunt Cannon",
+  "version": "1.0.0",
+  "description": "Launch Stunty from a giant cannon, bounce off trampolines, balloons, and TNT barrels, and fly as far as you can!",
+  "author": "Samarth Chinde",
+  "orientation": "portrait",
+  "logicalWidth": 1080,
+  "logicalHeight": 1920,
+  "platforms": ["none", "poki", "crazygames"],
+  "tags": ["arcade", "physics", "launcher"]
+}
+

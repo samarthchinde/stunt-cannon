@@ -1,0 +1,9 @@
+node_modules/
+dist/
+zips/
+.env
+.env.*
+balance-report.csv
+playwright-report/
+test-results/
+

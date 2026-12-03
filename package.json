@@ -1,0 +1,33 @@
+{
+  "name": "stunt-cannon",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsx tools/build-all.ts",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src tools tests",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "bot-sim": "tsx tools/bot-sim.ts",
+    "economy-report": "tsx tools/economy-report.ts"
+  },
+  "dependencies": {
+    "phaser": "^3.88.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.20.0",
+    "@playwright/test": "^1.50.1",
+    "@types/node": "^22.13.4",
+    "eslint": "^9.20.0",
+    "jszip": "^3.10.1",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3",
+    "typescript-eslint": "^8.24.1",
+    "vite": "^6.1.1",
+    "vitest": "^3.0.6"
+  }
+}
+
